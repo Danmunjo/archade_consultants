@@ -60,6 +60,43 @@ img {
 section {
     padding: 100px 0;
 }
+    /*photo*/
+    .photo-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin: 30px auto;
+}
+
+.photo-card {
+    background: #fff;
+    padding: 15px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.photo-card:hover {
+    transform: translateY(-8px);
+}
+
+.photo-card img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.photo-card h3 {
+    color: #222;
+    margin-top: 15px;
+}
+
+@media(max-width: 600px) {
+    .photo-gallery {
+        grid-template-columns: 1fr;
+    }
+}
 
 /* NAVIGATION */
 
